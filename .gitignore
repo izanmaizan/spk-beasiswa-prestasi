@@ -1,0 +1,13 @@
+# PHP
+php/cache/*
+!php/cache/.gitkeep
+php/logs/*
+!php/logs/.gitkeep
+php/backups/*
+!php/backups/.gitkeep
+php/uploads/*
+!php/uploads/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
